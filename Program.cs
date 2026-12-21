@@ -25,47 +25,19 @@
                         break;
 
                     case "1":
-                        Console.Write("Ange ålder: ");
-                        // TryParse ger false i stället för krasch om användaren skriver text
-                        if (int.TryParse(Console.ReadLine(), out int age))
-                        {
-                            int price = GetPrice(age);
-                            if (price == 80) Console.WriteLine("Ungdomspris: 80kr");
-                            else if (price == 90) Console.WriteLine("Pensionärspris: 90kr");
-                            else Console.WriteLine("Standardpris: 120kr");
-                        }
-                        else
-                        {
-                            Console.WriteLine("Det där var inte en siffra.");
-                        }
+                        int age = ReadInt("Ange ålder: ");
+                        Console.WriteLine($"Biljettpris: {GetPrice(age)}kr");
                         break;
 
                     case "2":
-                        Console.Write("hur många personer är ni?: ");
-                        if (int.TryParse(Console.ReadLine(), out int count) && count > 0)
+                        int count = ReadInt("Hur många personer är ni?: ");
+                        int total = 0;
+                        for (int i = 0; i < count; i++)
                         {
-                            int total = 0; // Totalpris för hela sällskapet
-
-                            for (int i = 1; i <= count; i++)
-                            {
-                                Console.Write($"Ange ålder för person {i}: ");
-                                if (int.TryParse(Console.ReadLine(), out int personAge))
-                                {
-                                    total += GetPrice(personAge);
-                                }
-                                else
-                                {
-                                    Console.WriteLine("Det där var inte en siffra. Försök igen.");
-                                }
-                            }
-
-                            Console.WriteLine($"Antal personer: {count}");
-                            Console.WriteLine($"Totalpris för sällskapet: {total}kr");
+                            total += GetPrice(ReadInt($"Ange ålder för person {i + 1}: "));
                         }
-                        else
-                        {
-                            Console.WriteLine("Det där var inte en giltig siffra. Ange ett heltal större än 0.");
-                        }
+                        Console.WriteLine($"Totalt antal personer: {count} st");
+                        Console.WriteLine($"Totalpris för sällskapet: {total} kr");
                         break;
 
                     case "3":
@@ -99,6 +71,17 @@
                     default:
                         Console.WriteLine("Det där är väl ingen ålder, försök igen.");
                         break;
+                }
+            }
+
+            static int ReadInt(string prompt)
+            {
+                while (true)
+                {
+                    Console.Write(prompt);
+                    if (int.TryParse(Console.ReadLine(), out int value) && value >= 0)
+                        return value;
+                    Console.WriteLine("Det där var inte en giltig siffra. Ange ett heltal större än eller lika med 0.");
                 }
             }
 
