@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FlowControl")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2969deef98f5d3c1d9bce58630b510ef4ec817dc")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+92b626674a7b40f67bb16b7b61383e13abfce084")]
 [assembly: System.Reflection.AssemblyProductAttribute("FlowControl")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FlowControl")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

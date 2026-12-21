@@ -13,10 +13,10 @@
                 Console.WriteLine("1. Ungdom eller pensionär (pris för en person)");
                 Console.WriteLine("2. Pris för ett helt sällskap");
                 Console.WriteLine("3. Upprepa en text tio gånger");
+                Console.WriteLine("4. Hitta tredje ordet i en mening");
                 Console.WriteLine("0. Avsluta");
 
-                // Får feltmeddelande om jag inte använder ?? string.Empty, men det är ju egentligen inte nödvändigt.
-                string choise = Console.ReadLine() ?? string.Empty;
+                string choise = Console.ReadLine() ?? "";
 
                 switch (choise)
                 {
