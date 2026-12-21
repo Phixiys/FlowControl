@@ -82,7 +82,8 @@
                         Console.WriteLine("Skriv en mening med minst tre ord.");
                         string sentence = Console.ReadLine() ?? "";
 
-                        var words = sentence.Split(' ');
+                        // Dela upp meningen i ord och ta bort eventuella tomma strängar
+                        var words = sentence.Split(' ', StringSplitOptions.RemoveEmptyEntries);
 
                         if (words.Length >= 3)
                         {
