@@ -40,6 +40,34 @@
                         }
                         break;
 
+                    case "2":
+                        Console.Write("hur många personer är ni?: ");
+                        if (int.TryParse(Console.ReadLine(), out int count) && count > 0)
+                        {
+                            int total = 0; // Totalpris för hela sällskapet
+
+                            for (int i = 1; i <= count; i++)
+                            {
+                                Console.Write($"Ange ålder för person {i}: ");
+                                if (int.TryParse(Console.ReadLine(), out int personAge))
+                                {
+                                    total += GetPrice(personAge);
+                                }
+                                else
+                                {
+                                    Console.WriteLine("Det där var inte en siffra. Försök igen.");
+                                }
+                            }
+
+                            Console.WriteLine($"Antal personer: {count}");
+                            Console.WriteLine($"Totalpris för sällskapet: {total}kr");
+                        }
+                        else
+                        {
+                            Console.WriteLine("Det där var inte en giltig siffra. Ange ett heltal större än 0.");
+                        }
+                        break;
+
                     default:
                         Console.WriteLine("Det där är väl ingen ålder, försök igen.");
                         break;
