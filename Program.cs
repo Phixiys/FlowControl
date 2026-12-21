@@ -105,16 +105,21 @@
             // Returnerar biljettpriset för en ålder.
             static int GetPrice(int age)
             {
-                if (age < 20)
-                {
-                    return 80;      // Ungdomspris
-                }
+                if (age < 5 || age > 100)
+                    return 0;       // Gratis (Extrauppgift)
                 else
                 {
-                    if (age > 64)
-                        return 90;  // Pensionärspris
+                    if (age < 20)
+                    {
+                        return 80;      // Ungdomspris
+                    }
                     else
-                        return 120; // Standardpris
+                    {
+                        if (age > 64)
+                            return 90;  // Pensionärspris
+                        else
+                            return 120; // Standardpris
+                    }
                 }
             }
         }
