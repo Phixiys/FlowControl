@@ -24,8 +24,24 @@
                         isRunning = false;
                         break;
 
+                    case "1":
+                        Console.Write("Ange ålder: ");
+                        // TryParse ger false i stället för krasch om användaren skriver text
+                        if (int.TryParse(Console.ReadLine(), out int age))
+                        {
+                            int price = GetPrice(age);
+                            if (price == 80) Console.WriteLine("Ungdomspris: 80kr");
+                            else if (price == 90) Console.WriteLine("Pensionärspris: 90kr");
+                            else Console.WriteLine("Standardpris: 120kr");
+                        }
+                        else
+                        {
+                            Console.WriteLine("Det där var inte en siffra.");
+                        }
+                        break;
+
                     default:
-                        Console.WriteLine("Felaktig inmatning, försök igen.");
+                        Console.WriteLine("Det där är väl ingen ålder, försök igen.");
                         break;
                 }
             }
