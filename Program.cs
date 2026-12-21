@@ -68,6 +68,16 @@
                         }
                         break;
 
+                    case "3":
+                        Console.Write("Skriv en text: ");
+                        string text = Console.ReadLine() ?? string.Empty;
+                        for (int i = 0; i < 10; i++)
+                        {   // Write istället för WriteLine för att skriva på samma rad
+                            Console.Write($"{i}. {text} ");
+                        }
+                        Console.WriteLine(); // Radbrytning efter loopen
+                        break;
+
                     default:
                         Console.WriteLine("Det där är väl ingen ålder, försök igen.");
                         break;
