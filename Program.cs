@@ -78,6 +78,23 @@
                         Console.WriteLine(); // Radbrytning efter loopen
                         break;
 
+                    case "4":
+                        Console.WriteLine("Skriv en mening med minst tre ord.");
+                        string sentence = Console.ReadLine() ?? "";
+
+                        var words = sentence.Split(' ');
+
+                        if (words.Length >= 3)
+                        {
+                            // Vill man snygga till det så kan man skippa måsvingarna.
+                            Console.WriteLine($"Tredje ordet i meningen är: {words[2]}"); // Index börjar på 0, så det tredje ordet är index 2
+                        }
+                        else
+                        {
+                            Console.WriteLine("Mening innehåller inte minst tre ord.");
+                        }
+                        break;
+
                     default:
                         Console.WriteLine("Det där är väl ingen ålder, försök igen.");
                         break;
