@@ -1,0 +1,15 @@
+/Users/sasa/Lexicon/FlowControl/bin/Debug/net10.0/FlowControl
+/Users/sasa/Lexicon/FlowControl/bin/Debug/net10.0/FlowControl.deps.json
+/Users/sasa/Lexicon/FlowControl/bin/Debug/net10.0/FlowControl.runtimeconfig.json
+/Users/sasa/Lexicon/FlowControl/bin/Debug/net10.0/FlowControl.dll
+/Users/sasa/Lexicon/FlowControl/bin/Debug/net10.0/FlowControl.pdb
+/Users/sasa/Lexicon/FlowControl/obj/Debug/net10.0/FlowControl.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sasa/Lexicon/FlowControl/obj/Debug/net10.0/FlowControl.AssemblyInfoInputs.cache
+/Users/sasa/Lexicon/FlowControl/obj/Debug/net10.0/FlowControl.AssemblyInfo.cs
+/Users/sasa/Lexicon/FlowControl/obj/Debug/net10.0/FlowControl.csproj.CoreCompileInputs.cache
+/Users/sasa/Lexicon/FlowControl/obj/Debug/net10.0/FlowControl.sourcelink.json
+/Users/sasa/Lexicon/FlowControl/obj/Debug/net10.0/FlowControl.dll
+/Users/sasa/Lexicon/FlowControl/obj/Debug/net10.0/refint/FlowControl.dll
+/Users/sasa/Lexicon/FlowControl/obj/Debug/net10.0/FlowControl.pdb
+/Users/sasa/Lexicon/FlowControl/obj/Debug/net10.0/FlowControl.genruntimeconfig.cache
+/Users/sasa/Lexicon/FlowControl/obj/Debug/net10.0/ref/FlowControl.dll
